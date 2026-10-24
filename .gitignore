@@ -1,0 +1,14 @@
+
+# Big dataset files - never push these
+data/raw/
+*.csv
+!data/sample_transactions.csv
+
+# Trained models and Python junk
+models/*.pkl
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
