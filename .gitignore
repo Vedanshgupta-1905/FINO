@@ -12,3 +12,16 @@ __pycache__/
 .venv/
 venv/
 .DS_Store
+
+# FINO — secrets and user data
+.env
+.env.*
+.streamlit/secrets.toml
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+data/private/
+*.sql.gz
+*.bak
+models/*.joblib
