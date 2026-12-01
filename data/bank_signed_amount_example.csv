@@ -1,0 +1,4 @@
+Transaction Date,Description,Amount,Type
+2026-10-01,Amazon online shopping,"1,500.00",DR
+2026-10-02,UPI/SWIGGY/FOOD,450,DR
+2026-10-03,Salary credit,20000,CR
