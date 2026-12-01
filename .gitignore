@@ -1,27 +1,38 @@
-
-# Big dataset files - never push these
-data/raw/
-*.csv
-!data/sample_transactions.csv
-
-# Trained models and Python junk
-models/*.pkl
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
-.venv/
-venv/
-.DS_Store
-
-# FINO — secrets and user data
+# FINO - do not publish personal data or credentials
 .env
 .env.*
+!.env.example
 .streamlit/secrets.toml
+.venv/
+.venv-*/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+# Local banking/account data and databases
+raw_statements/
+user_uploads/
+exports/
+data/private/
+data/raw/
+data/processed/
 *.db
-*.db-*
 *.sqlite
 *.sqlite3
-data/private/
 *.sql.gz
-*.bak
+*.pdf
+*.xlsx
+*.xls
+# Allow only the two original small demonstration models shipped with this project
+models/*.pkl
 models/*.joblib
+!models/best_classifier.pkl
+!models/tfidf_vectorizer.pkl
+# Logs and runtime artifacts
+*.log
+*.tmp
+.DS_Store
